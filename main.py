@@ -1,6 +1,6 @@
 """Forgot-password excuse, one line."""
 import os
-LINE = "I changed it after the bank scare and taped the new one under my keyboard, which is now at my sister's house in Depok."
+LINE = "I changed it after the bank scare, taped it under my keyboard, then lent that keyboard to my sister in Depok last Tuesday."
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w") as f:
